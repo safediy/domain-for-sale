@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ushbu domen sotiladi</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    background:#0f1117;color:#f1f3f8;text-align:center
+  }
+  main{max-width:560px;width:100%}
+  h1{font-size:clamp(34px,8vw,64px);font-weight:800;letter-spacing:-1px;word-break:break-word}
+  p{color:#a3a9b8;font-size:20px;margin:14px 0 36px}
+  .links{display:flex;flex-direction:column;gap:12px}
+  a{
+    display:block;padding:16px;border-radius:12px;text-decoration:none;
+    font-size:18px;font-weight:600;color:#fff;transition:opacity .2s
+  }
+  a:hover{opacity:.85}
+  .tg{background:#229ED9}
+  .ph{background:#2a2f3d}
+</style>
+</head>
+<body>
+  <main>
+    <h1 id="domain"></h1>
+    <p>Ushbu domen sotiladi</p>
+    <div class="links">
+      <a class="tg" href="https://t.me/safediy" target="_blank" rel="noopener">Telegram: @safediy</a>
+      <a class="ph" href="tel:+998936060509">Telefon: +998 93 606 05 09</a>
+    </div>
+  </main>
+<script>
+  const h = location.hostname.replace(/^www\./, '');
+  if (h) {
+    document.getElementById('domain').textContent = h;
+    document.title = h + ' — sotiladi';
+  }
+</script>
+</body>
+</html>
